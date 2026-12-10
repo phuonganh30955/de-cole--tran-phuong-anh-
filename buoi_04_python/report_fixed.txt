@@ -1,0 +1,34 @@
+===== BAO CAO DOI SOAT GLOBALMART (DA KIEM DINH) =====
+San pham dang ban        : 1,950/2,000
+Dong don goc             : 50,000
+Don duy nhat             : 48,800
+Tong don PAID hop le     : 26,820
+Tong doanh thu thuan     : 71,950,021,450 VND
+
+--- Top 5 thanh pho (da chuan hoa) ---
+Thanh pho            |    Doanh thu (VND)
+Da Nang              |     10,980,463,650
+Hai Phong            |     10,449,198,800
+Can Tho              |     10,393,561,750
+TP HCM               |     10,355,763,550
+Binh Duong           |     10,318,969,450
+
+--- Phan loai Quarantine ---
+Nhom loi                 |   So don | Mo ta
+orphan_customer_id       |      180 | Ma khach hang khong co trong customers.csv
+blacklisted_customer     |    4,933 | Khach hang nam trong blacklist
+invalid_or_future_date   |      117 | Ngay khong ton tai hoac sau 2026-12-31
+invalid_quantity         |      196 | So luong khong phai so nguyen duong
+invalid_discount         |      130 | Chiet khau ngoai doan [0, 1]
+invalid_price            |        0 | Gia khong doc duoc
+TONG                     |    5,556 |
+Kiem tra bao toan so dong: 43,244 hop le + 5,556 Quarantine = 48,800 (don duy nhat 48,800)
+
+--- Doi soat thanh toan ---
+Missing Payment          : 219
+Double Charge            : 118
+Amount Mismatch          : 144
+Dong JSON hong           : 18
+Su kien UTC (Z) -> UTC+7 : 9,044
+
+Thoi gian chay: 0.4995 giay
