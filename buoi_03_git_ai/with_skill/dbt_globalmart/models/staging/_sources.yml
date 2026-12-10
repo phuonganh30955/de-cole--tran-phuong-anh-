@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw
+    description: File thô trong raw_data/, đọc nguyên dạng chuỗi rồi làm sạch ở staging.
+    tables:
+      - name: orders_raw
+        meta:
+          external_location: "read_csv('{{ var('raw_dir') }}/orders_raw.csv', header=true, all_varchar=true)"
+      - name: products
+        meta:
+          external_location: "read_csv('{{ var('raw_dir') }}/products.csv', header=true, all_varchar=true)"
+        columns:
+          - name: product_id
+            tests: [unique, not_null]
+      - name: blacklist_customers
+        meta:
+          external_location: "read_csv('{{ var('raw_dir') }}/blacklist_customers.txt', header=false, names=['customer_id'], all_varchar=true)"

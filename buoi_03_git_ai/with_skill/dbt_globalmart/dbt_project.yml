@@ -1,0 +1,21 @@
+name: globalmart
+version: "1.0.0"
+config-version: 2
+profile: globalmart
+
+model-paths: ["models"]
+
+vars:
+  raw_dir: "../../../raw_data"     # thư mục CSV thô, tính từ thư mục dbt project
+  start_date: "2026-01-01"         # khoảng nửa mở [start_date, end_date) theo ngày đặt hàng (giờ VN)
+  end_date: "2026-12-11"
+  status_lookback_days: 7          # đơn đổi trạng thái muộn tối đa N ngày sau khi đặt
+
+models:
+  globalmart:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: incremental
