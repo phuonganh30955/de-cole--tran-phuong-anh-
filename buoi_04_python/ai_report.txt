@@ -1,0 +1,14 @@
+===== BAO CAO GLOBALMART =====
+San pham dang ban: 2000/2000
+Don hang goc: 48800 don duy nhat
+Tong so don PAID hop le: 27326
+Tong doanh thu thuan: 67,289,440,450 VND
+Top 5 thanh pho:
+  Binh Duong: 10,014,013,350 VND
+  Hai Phong: 9,987,817,850 VND
+  Can Tho: 9,635,615,100 VND
+  Dong Nai: 9,155,633,450 VND
+  Da Nang: 8,908,431,050 VND
+Don PAID thieu thanh toan: 580
+Don lech so tien: 593
+Thoi gian chay: 0.9208 giay

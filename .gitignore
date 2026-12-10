@@ -12,3 +12,7 @@ raw_data/
 __pycache__/
 
 buoi_03_git_ai/baseline/output/
+
+.venv/
+__pycache__/
+quarantine_orders.csv
