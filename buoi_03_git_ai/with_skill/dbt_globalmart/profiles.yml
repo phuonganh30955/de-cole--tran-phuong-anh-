@@ -1,0 +1,7 @@
+globalmart:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: globalmart.duckdb
+      threads: 4

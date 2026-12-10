@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: fct_daily_category_net_revenue
+    description: >
+      Doanh thu thuần (đơn PAID, sau chiết khấu, chưa thuế, loại khách blacklist)
+      theo ngày đặt hàng (giờ VN) và danh mục sản phẩm.
+    columns:
+      - name: order_date
+        tests: [not_null]
+      - name: product_category
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [Electronics, Groceries, Home & Living, Books, Beauty, Fashion, Sports]
+      - name: net_revenue_vnd
+        tests: [not_null]
